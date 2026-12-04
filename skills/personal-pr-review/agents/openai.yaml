@@ -1,0 +1,5 @@
+interface:
+  display_name: "Declan's Personal PR Review"
+  short_description: "Review diffs, pull requests, and author updates"
+policy:
+  allow_implicit_invocation: true
